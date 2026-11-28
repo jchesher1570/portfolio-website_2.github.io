@@ -1230,6 +1230,40 @@ body.dark .track { fill: var(--track-on); } body.dark .knob { transform: transla
         display: none;
     }
 
+    /* Fixed theme switcher beneath the navigation bar */
+
+#theme-switcher_wrapper,
+#theme-switcher_wrapper.visible {
+    position: fixed;
+
+    top: var(--top-nav-height);
+    left: 0;
+    right: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 3.5rem;
+
+    margin: 0;
+    padding: 0;
+
+    background: transparent;
+    border: 0;
+
+    z-index: 999;
+
+    pointer-events: none;
+}
+
+#theme-switcher {
+    margin: 0;
+    pointer-events: auto;
+}
+
+
     /* -----------------------------------------
        Social icons - right side
        ----------------------------------------- */
@@ -1601,6 +1635,40 @@ body.dark .track { fill: var(--track-on); } body.dark .knob { transform: transla
         letter-spacing: 0.04em;
     }
 
+
+    /* Fixed theme switcher beneath the navigation bar */
+
+#theme-switcher_wrapper,
+#theme-switcher_wrapper.visible {
+    position: fixed;
+
+    top: var(--top-nav-height);
+    left: 0;
+    right: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 3.5rem;
+
+    margin: 0;
+    padding: 0;
+
+    background: transparent;
+    border: 0;
+
+    z-index: 999;
+
+    pointer-events: none;
+}
+
+#theme-switcher {
+    margin: 0;
+    pointer-events: auto;
+}
+
     .social-list {
         gap: 0.1rem;
     }
@@ -1691,6 +1759,39 @@ body.dark .track { fill: var(--track-on); } body.dark .knob { transform: transla
         letter-spacing: 0;
     }
 
+    /* Fixed theme switcher beneath the navigation bar */
+
+#theme-switcher_wrapper,
+#theme-switcher_wrapper.visible {
+    position: fixed;
+
+    top: var(--top-nav-height);
+    left: 0;
+    right: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 3.5rem;
+
+    margin: 0;
+    padding: 0;
+
+    background: transparent;
+    border: 0;
+
+    z-index: 999;
+
+    pointer-events: none;
+}
+
+#theme-switcher {
+    margin: 0;
+    pointer-events: auto;
+}
+
     .social-list_link {
         width: 1.45rem;
     }
@@ -1724,6 +1825,39 @@ body.dark .track { fill: var(--track-on); } body.dark .knob { transform: transla
    ===================================================== */
 
 @media (max-width: 1199px) {
+
+    /* Fixed theme switcher beneath the navigation bar */
+
+#theme-switcher_wrapper,
+#theme-switcher_wrapper.visible {
+    position: fixed;
+
+    top: var(--top-nav-height);
+    left: 0;
+    right: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 3.5rem;
+
+    margin: 0;
+    padding: 0;
+
+    background: transparent;
+    border: 0;
+
+    z-index: 999;
+
+    pointer-events: none;
+}
+
+#theme-switcher {
+    margin: 0;
+    pointer-events: auto;
+}
 
     /* Stack all three categories vertically */
     .skills-columns {
