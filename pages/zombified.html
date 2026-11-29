@@ -247,26 +247,42 @@
      
 
     <div id="back_project_links">
-      <a href="./projects.html" class="back_project_link"><span class="back_arrow">←</span> BACK</a>
+
+    <a href="./projects.html" class="back_project_link">
+        <span class="back_arrow">←</span> BACK
+    </a>
+
+    <div class="project-links">
+
+        <a href="https://github.com/jchesher1570/Zombified"
+           id="github_link"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <span class="tag">
+                Github <span class="arrow">↗</span>
+            </span>
+
+        </a>
+
+        <a href="https://jchesher1570.github.io/Zombified/"
+           id="demo_link"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <span class="tag">
+                Demo <span class="arrow">↗</span>
+            </span>
+
+        </a>
+
     </div>
 
-    <h2 class="hs-title" id="project-title">
-      ZOMBIFIED
+</div>
 
-      <span class="project-links">
-        <a href="https://github.com/jchesher1570/Zombified" id="github_link" href="..." target="_blank">
-          <span class="tag">
-            Github <span class="arrow">↗</span>
-          </span>
-        </a>
-
-        <a href="https://jchesher1570.github.io/Zombified/" id="demo_link" href="..." target="_blank">
-          <span class="tag">
-            Demo <span class="arrow">↗</span>
-          </span>
-        </a>
-      </span>
-    </h2>
+<h2 class="hs-title" id="project-title">
+    ZOMBIFIED
+</h2>
 
     <section id="zombie_summary" class="fade-in visible">
         <div class="summary_lhs">
@@ -287,14 +303,26 @@
             </div>
           </div>
           <div class="summary_row" id="duration_roles">
-            <h3 class="summary_subtitle" id="duration_title">DURATION</h3>
-            <h3 class="summary_subtitle" id="roles_title">ROLE</h3>
+             <div class="summary_detail">
+                 <h3 class="summary_subtitle" id="duration_title">
+                     DURATION
+                 </h3>
+                 <p class="summary_basic_info" id="duration_info">
+                     1 week
+                 </p>
+             </div>
+             <div class="summary_detail">
+                 <h3 class="summary_subtitle" id="roles_title">
+                     ROLE
+                 </h3>
+                 <p class="summary_basic_info" id="roles_info">
+                     Design / Frontend / Backend
+                 </p>
+             </div>
           </div>
-          <div class="summary_row" id="data_entry">
-            <p class="summary_basic_info" id="duration_info">1 week</p>
-            <p class="summary_basic_info" id="roles_info">Design / Frontend / Backend</p>
           </div>
 
+          <div class="project_gallery">
           <div class="gallery_carousel">
               <button id="carousel_left" class="carousel_btn">
                 <svg class="button_frame" viewBox="0 0 100 200">
@@ -364,19 +392,43 @@
                 </svg>
               </button>
           </div>
-          <div class="carousel_indicators"></div>
-        </div>
-
-        <div class="summary_rhs">
-          <div id="summary_section">
-            <h3 class="summary_subtitle" id="summary_title">SUMMARY</h3>
-            <p id="summary_paragraph">A JavaScript based pac man game centered around the theme of zombies. I designed all art and textures for the game, as well as movement animation for the playable character.</p>
+             <div class="carousel_indicators"></div>
+          </div> <!-- End of project_gallery -->
+          
+          
+          <!-- RIGHT-HAND SUMMARY COLUMN -->
+          
+          <div class="summary_rhs">
+          
+              <div id="summary_section">
+          
+                  <h3 class="summary_subtitle" id="summary_title">
+                      SUMMARY
+                  </h3>
+          
+                  <p id="summary_paragraph">
+                      A JavaScript based pac man game centered around
+                      the theme of zombies. I designed all art and
+                      textures for the game, as well as movement
+                      animation for the playable character.
+                  </p>
+          
+              </div>
+          
+          </div> <!-- End of summary_rhs -->
+          
+          
+          <!-- INDEPENDENT NEXT PROJECT LINK -->
+          
+          <div id="next_project_links">
+          
+              <a href="2d_platformer.html" class="next_project_link">
+                  2D PLATFORMER <span class="arrow">→</span>
+              </a>
+          
           </div>
-            <div id="next_project_links">
-              <a href="2d_platformer.html" class="next_project_link">2D PLATFORMER <span class="arrow">→</span></a>
-            </div>
-        </div>
-     </section>
+
+</section>
 
    <script src="../scripts/project_gallery.js"></script>
    <script src="../scripts/themeSelector1.js"></script>
