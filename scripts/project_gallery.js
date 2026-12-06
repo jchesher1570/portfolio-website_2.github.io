@@ -15,6 +15,22 @@ const leftButton = document.getElementById("carousel_left");
 const rightButton = document.getElementById("carousel_right");
 const indicatorsContainer = document.querySelector(".carousel_indicators");
 
+
+const galleryViewport =
+    document.querySelector(".gallery_viewport");
+
+const galleryResizeObserver = new ResizeObserver(() => {
+
+    resetPreview();
+
+});
+
+galleryResizeObserver.observe(galleryViewport);
+
+
+
+
+
 function updateImage() {
 
     track.style.transform =
@@ -48,8 +64,14 @@ function updateImage() {
 }
 
 function getTrackOffset(index) {
-    const width = document.querySelector(".gallery_viewport").clientWidth;
-    const gap = parseFloat(getComputedStyle(track).gap);
+
+    const viewport =
+        document.querySelector(".gallery_viewport");
+
+    const width = viewport.clientWidth;
+
+    const gap =
+        parseFloat(getComputedStyle(track).columnGap) || 0;
 
     return index * (width + gap);
 }
@@ -72,16 +94,60 @@ leftButton.addEventListener("click", () => {
 
 });
 
+
+
+
+
+function getPreviewAmount() {
+
+    const viewport =
+        document.querySelector(".gallery_viewport");
+
+    return Math.min(150, viewport.clientWidth * 0.2);
+}
+
+
+
+
+
+
+
 rightButton.addEventListener("mouseenter", () => {
 
-    const previewAmount = 150;
+    if (!window.matchMedia("(hover: hover)").matches) {
+        return;
+    }
+
+    const previewAmount = getPreviewAmount();
 
     const offset = getTrackOffset(currentIndex);
 
     track.style.transform =
-        `translateX(-${offset + previewAmount}px)`;
+        `translateX(${-offset - previewAmount}px)`;
 
 });
+
+leftButton.addEventListener("mouseenter", () => {
+
+    if (!window.matchMedia("(hover: hover)").matches) {
+        return;
+    }
+
+    const previewAmount = getPreviewAmount();
+
+    const offset = getTrackOffset(currentIndex);
+
+    track.style.transform =
+        `translateX(${-offset + previewAmount}px)`;
+
+});
+
+
+
+
+
+
+
 
 leftButton.addEventListener("mouseenter", () => {
 

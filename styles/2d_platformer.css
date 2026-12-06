@@ -1,39 +1,3 @@
-#platformer_2d-title {
-  position: relative;
-  display: inline-block;
-  margin-left: 17.875rem;
-  margin-top: 3rem;
-  font-size: 2.5rem;
-  font-family: 'PPNeueMontreal-Thin';
-}
-
-#platformer_2d-title::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: -10px;
-  width: 500%;
-  height: 1px;
-  background-color: rgba(var(--primary-text-rgb), 0.5);
-}
-
-#links_2d {
-  position: absolute;
-  right: -397%;
-  bottom: 0;
-
-  display: flex;
-  gap: 1rem;
-  align-items: center;
-}
-
-#links_2d .tag {
-  font-size: 1.25rem;
-  color: var(--primary-text);
-  white-space: nowrap;
-  font-family: "PPNeueMontreal-Thin";
-}
-
 .arrow {
     display: inline-block;
     transition: transform 0.25s ease;
