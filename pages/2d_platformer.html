@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zombified Project Summary</title>
+  <title>2D Platformer Project Summary</title>
   <!-- Reset file -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
   <!-- Fonts -->
@@ -16,7 +16,6 @@
   <!-- Styles -->
   <link rel="stylesheet" href="../styles/style.css" />
   <link rel="stylesheet" href="../styles/zombified.css" />
-  <link rel="stylesheet" href="../styles/2d_platformer.css" />
   <link rel="icon" href="../static/dark-favicon-32x32.png" />
 </head>
 
@@ -247,71 +246,132 @@
     </div>
      
     <div id="back_project_links">
-        <a href="./projects.html" class="back_project_link"><span class="back_arrow">←</span> BACK</a>
+
+    <a href="./projects.html" class="back_project_link">
+        <span class="back_arrow">←</span> BACK
+    </a>
+
+    <div class="project-links">
+
+        <a href="https://github.com/jchesher1570/Project_1_2D_Platformer"
+           id="github_link"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <span class="tag">
+                Github <span class="arrow">↗</span>
+            </span>
+
+        </a>
+
     </div>
 
-    <h2 class="hs-title" id="platformer_2d-title">
-      2D PLATFORMER
+</div>
 
-      <span class="project-links" id="links_2d">
-        <a href="https://github.com/jchesher1570/Project_1_2D_Platformer" id="github_link" href="..." target="_blank">
-          <span class="tag">
-            Github <span class="arrow">↗</span>
-          </span>
-        </a>
-      </span>
-    </h2>
+<h2 class="hs-title" id="project-title">
+    2D PLATFORMER
+</h2>
 
     <section id="zombie_summary" class="fade-in visible">
-        <div class="summary_lhs">
-          <div id="tools_info">
-            <h3 class="summary_subtitle" id="tools_title">TOOLS</h3>
-            <div id="tools">
-              <div class="tools-grid">
-                <!-- Development tools -->
-                <div class="tool">
-                  <i class="devicon-c-plain"></i>
-                </div>
-                <div class="tool">
-                  <i class="devicon-cplusplus-plain"></i>
-                </div>
-                <div class="tool">
-                  <i class="devicon-cmake-plain-wordmark"></i>
-                </div>
-                <div class="tool">
-                  <i class="devicon-opengl-plain"></i>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="summary_row" id="duration_roles">
-            <h3 class="summary_subtitle" id="duration_title">DURATION</h3>
-            <h3 class="summary_subtitle" id="roles_title">ROLE</h3>
-          </div>
-          <div class="summary_row" id="data_entry">
-            <p class="summary_basic_info" id="duration_info">1 week</p>
-            <p class="summary_basic_info" id="roles_info">Design / Frontend / Backend</p>
-          </div>
 
-          <div class="gallery_carousel">
-              <button id="carousel_left" class="carousel_btn">
+    <!-- ====================================
+         PROJECT DETAILS
+         ==================================== -->
+
+    <div class="summary_lhs">
+
+        <!-- Development tools -->
+
+        <div id="tools_info">
+
+            <h3 class="summary_subtitle" id="tools_title">
+                TOOLS
+            </h3>
+
+            <div id="tools">
+
+                <div class="tools-grid">
+
+                    <div class="tool">
+                        <i class="devicon-c-plain"></i>
+                    </div>
+
+                    <div class="tool">
+                        <i class="devicon-cplusplus-plain"></i>
+                    </div>
+
+                    <div class="tool">
+                        <i class="devicon-cmake-plain-wordmark"></i>
+                    </div>
+
+                    <div class="tool">
+                        <i class="devicon-opengl-plain"></i>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Duration and role -->
+
+        <div class="summary_row" id="duration_roles">
+
+            <div class="summary_detail">
+
+                <h3 class="summary_subtitle" id="duration_title">
+                    DURATION
+                </h3>
+
+                <p class="summary_basic_info" id="duration_info">
+                    1 week
+                </p>
+
+            </div>
+
+            <div class="summary_detail">
+
+                <h3 class="summary_subtitle" id="roles_title">
+                    ROLE
+                </h3>
+
+                <p class="summary_basic_info" id="roles_info">
+                    Design / Frontend / Backend
+                </p>
+
+            </div>
+
+        </div>
+
+    </div> <!-- End of summary_lhs -->
+
+
+    <!-- ====================================
+         INDEPENDENT PICTURE GALLERY
+         ==================================== -->
+
+    <div class="project_gallery">
+
+        <div class="gallery_carousel">
+
+            <!-- Previous image button -->
+
+            <button id="carousel_left"
+                    class="carousel_btn"
+                    aria-label="Previous image">
+
                 <svg class="button_frame" viewBox="0 0 100 200">
+
                     <path
                         d="
                         M 82 20
-                        L 82 20
                         L 82 76
                         L 62 100
                         L 82 124
                         L 82 180
-                        L 82 180
-
                         L 14 100
-                        L 14 100
-                        L 14 100
-
                         L 82 20
-
                         Z"
                         fill="transparent"
                         stroke="currentColor"
@@ -319,59 +379,119 @@
                         stroke-linejoin="miter"
                         stroke-linecap="square"
                     />
-                </svg>
-              </button>
 
-              <div class="gallery_viewport">
+                </svg>
+
+            </button>
+
+
+            <!-- Gallery viewport -->
+
+            <div class="gallery_viewport">
+
                 <div class="gallery_track">
-                    <img src="../images/2d_platformer_start.png">
-                    <img src="../images/few_enemies_2d_platformer.png">
-                    <img src="../images/red_enemy_chase.png">
-                    <img src="../images/moment_of_safety.png">
-                    <img src="../images/one_bullet_fired.png">
-                    <img src="../images/jump_action.png">
-                    <img src="../images/many_bullets.png">
+
+                    <img src="../images/2d_platformer_start.png"
+                         alt="2D Platformer start screen">
+
+                    <img src="../images/few_enemies_2d_platformer.png"
+                         alt="Platformer enemies">
+
+                    <img src="../images/red_enemy_chase.png"
+                         alt="Red enemy chase">
+
+                    <img src="../images/moment_of_safety.png"
+                         alt="Moment of safety">
+
+                    <img src="../images/one_bullet_fired.png"
+                         alt="Player firing a bullet">
+
+                    <img src="../images/jump_action.png"
+                         alt="Player jumping">
+
+                    <img src="../images/many_bullets.png"
+                         alt="Multiple bullets">
+
                 </div>
-              </div>
 
-              <button id="carousel_right" class="carousel_btn">
+            </div>
+
+
+            <!-- Next image button -->
+
+            <button id="carousel_right"
+                    class="carousel_btn"
+                    aria-label="Next image">
+
                 <svg class="button_frame" viewBox="0 0 100 200">
-                  <path
-                    d="
-                    M 18 20
-                    L 18 20
-                    L 18 76
-                    L 38 100
-                    L 18 124
-                    L 18 180
-                    L 18 180
 
-                    L 86 100
-                    L 86 100
-                    L 86 100
+                    <path
+                        d="
+                        M 18 20
+                        L 18 76
+                        L 38 100
+                        L 18 124
+                        L 18 180
+                        L 86 100
+                        L 18 20
+                        Z"
+                        fill="transparent"
+                        stroke="currentColor"
+                        stroke-width="1"
+                        stroke-linejoin="miter"
+                        stroke-linecap="square"
+                    />
 
-                    L 18 20
-
-                    Z"
-                    fill="transparent"
-                    stroke="currentColor"
-                    stroke-width="1"
-                    stroke-linejoin="miter"
-                    stroke-linecap="square"
-                  />
                 </svg>
-              </button>
-          </div>
-          <div class="carousel_indicators"></div>
+
+            </button>
+
         </div>
 
-        <div class="summary_rhs">
-          <div id="summary_section">
-            <h3 class="summary_subtitle" id="summary_title">SUMMARY</h3>
-            <p id="summary_paragraph">A JavaScript based pac man game centered around the theme of zombies. I designed all art and textures for the game, as well as movement animation for the playable character.</p>
-          </div>
+        <!-- Carousel indicators -->
+
+        <div class="carousel_indicators"></div>
+
+    </div> <!-- End of project_gallery -->
+
+
+    <!-- ====================================
+         PROJECT SUMMARY
+         ==================================== -->
+
+    <div class="summary_rhs">
+
+        <div id="summary_section">
+
+            <h3 class="summary_subtitle" id="summary_title">
+                SUMMARY
+            </h3>
+
+            <p id="summary_paragraph">
+                A JavaScript based pac man game centered around
+                the theme of zombies. I designed all art and
+                textures for the game, as well as movement
+                animation for the playable character.
+            </p>
+
         </div>
-     </section>
+
+    </div> <!-- End of summary_rhs -->
+
+
+    <!-- ====================================
+         PROJECT NAVIGATION
+         ==================================== -->
+
+    <div id="next_project_links">
+
+        <a href="zombified.html" class="next_project_link">
+            ZOMBIFIED <span class="arrow">→</span>
+        </a>
+
+    </div>
+
+</section>
 
    <script src="../scripts/project_gallery.js"></script>
    <script src="../scripts/themeSelector1.js"></script>
