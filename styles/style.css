@@ -563,40 +563,17 @@ section, .skill, .social-list_link, .nav_link, .external_link, #logo, .link-icon
   text-decoration: none;
   overflow: hidden;
   color: var(--primary-text);
-  transition:
-  color 0.35s ease,
-  transform 0.35s ease;
+  opacity: 0.5;
+  transition: opacity 0.3s ease;
 }
 
-/* Expanding circular background */
-.social-list_link::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: 50%;
-  color: var(--nav-bg);
-  background: var(--primary-text);
-  transform: scale(0);
-  transform-origin: center;
-  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+/* Restore full opacity on hover */
+.social-list_link:hover,
+.social-list:hover {
+  opacity: 1;
 }
 
-/* Keep icon above animated background */
-.social-list_link .link-icon {
-  position: relative;
-  font-size: 1.5rem;
-}
 
-/* Hover animation */
-.social-list_link:hover::before {
-  transform: scale(1);
-}
-
-/* Change icon colour on hover */
-.social-list_link:hover {
-  color: var(--nav-bg);
-  transform: translateY(-3px);
-}
 
 /* ================================================= */
 /* Logo */
